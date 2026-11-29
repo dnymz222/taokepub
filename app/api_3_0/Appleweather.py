@@ -281,17 +281,17 @@ def weatherjsonLoclog(latitude, longitude):
     total = request.args.get('total', '1599918717')
     result = {}
 
-    code = checklatandlon(lat=lat, lng=lng, timestamp=timestamp, total=total)
-    if 200 == code:
-        pass
-    elif 201 == code:
-        result[x_code] = 201
-        result[x_meesage] = "time out ,no data"
-        return json.dumps(result)
-    elif 202 == code:
-        result[x_code] = 202
-        result[x_meesage] = "error,no data!"
-        return json.dumps(result)
+    # code = checklatandlon(lat=lat, lng=lng, timestamp=timestamp, total=total)
+    # if 200 == code:
+    #     pass
+    # elif 201 == code:
+    #     result[x_code] = 201
+    #     result[x_meesage] = "time out ,no data"
+    #     return json.dumps(result)
+    # elif 202 == code:
+    #     result[x_code] = 202
+    #     result[x_meesage] = "error,no data!"
+    #     return json.dumps(result)
 
     url = "https://weatherkit.apple.com/api/v1/weather/en/"+latitude+"/"+longitude
     param = {}
