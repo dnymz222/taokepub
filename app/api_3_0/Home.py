@@ -100,9 +100,11 @@ def fishconfig():
     isVip = request.args.get('isVip', '0')
     userType = request.args.get('userType', '0')
 
+    appversion = request.args.get("appVersion", "5.0")
+
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026,   2, 14, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026,   12, 14, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -110,6 +112,9 @@ def fishconfig():
             dict["isOpen"] = True
     else:
             dict["isOpen"] = False
+
+    if appversion == "5.8":
+        dict["isOpen"] = False
 
     dict["homeText"] = "双十二特惠终身会员原98现28元"
     dict["amount"] = "28.00"
