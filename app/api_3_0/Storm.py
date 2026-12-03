@@ -259,6 +259,7 @@ def openmeteosurfwave(lat, lng, tz) :
 
     url = "https://customer-marine-api.open-meteo.com/v1/marine?latitude="+ lat + "&longitude=" + lng + "&hourly=wave_height,wave_direction,wave_period,wind_wave_height,wind_wave_direction,wind_wave_period,swell_wave_height,swell_wave_direction,swell_wave_period,secondary_swell_wave_height,secondary_swell_wave_period,secondary_swell_wave_direction,sea_level_height_msl,sea_surface_temperature,ocean_current_velocity,ocean_current_direction&models=meteofrance_wave,meteofrance_currents&timeformat=unixtime&apikey=" + open_meteo_key +"&timezone=" + tz
 
+    print(url)
 
     try:
         req = urllib.request.Request(url)
@@ -287,6 +288,9 @@ def openmeteosurfweather(lat, lng,tz):
     result = {}
 
     url = "https://customer-api.open-meteo.com/v1/forecast?latitude="+ lat + "&longitude=" + lng + "&hourly=temperature_2m,relative_humidity_2m,dew_point_2m,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,is_day,precipitation,wind_gusts_10m,visibility&models=dwd_icon_global&timeformat=unixtime&forecast_days=7&apikey=" + open_meteo_key +"&timezone=" + tz
+
+
+    print(url)
 
     try:
         req = urllib.request.Request(url)
@@ -354,6 +358,7 @@ def openmeteosurfforecast():
 
             for i in range(0, n):
                 dict = {}
+
                 dict["airTemperature"] = weatherdatahourly["temperature_2m"][i]
                 dict["pictocode"] = weatherdatahourly["weather_code"][i]
                 dict["precipitation_probability"] = 0
@@ -372,8 +377,12 @@ def openmeteosurfforecast():
                 dict["waterTemperature"] = wavedatahourly["sea_surface_temperature_meteofrance_currents"][i]
 
                 dict["windDirection"] = weatherdatahourly["wind_direction_10m"][i]
-                dict["windSpeed"] = weatherdatahourly["wind_speed_10m"][i] / 3.6
-                dict["gust"] = weatherdatahourly["wind_gusts_10m"][i] / 3.6
+                try:
+                    dict["windSpeed"] = weatherdatahourly["wind_speed_10m"][i] / 3.6
+                    dict["gust"] = weatherdatahourly["wind_gusts_10m"][i] / 3.6
+                except Exception as e:
+                    dict["windSpeed"] = 0
+                    dict["gust"] = 0
 
                 dict["surfwaveHeight"] = 0
 
