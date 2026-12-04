@@ -35,7 +35,7 @@ def soluanrconfig():
 
     appversion = request.args.get("appVersion", "5.0")
 
-    outtime = datetime.datetime(2026, 12, 18, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026, 12, 14, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -45,12 +45,12 @@ def soluanrconfig():
         dict["isOpen"] = False
 
 
-    dict["homeText"] = "流星雨特惠终身会员原98元现58元"
+    dict["homeText"] = "双十二特惠终身会员原98元现58元"
     dict["amount"] = "58.00"
-    dict["mineText"] = "流星雨特惠"
-    dict["buttonText"] = "流星雨特惠(终身会员:原价￥98):￥58"
-    dict["tipText"] = "年度最大流星雨，双子座流星雨(ZHR150)来临之际,特推出特惠"
-    dict["orderName"] = "日出日落月相流星雨特惠(终身会员)"
+    dict["mineText"] = "双十二特惠"
+    dict["buttonText"] = "双十二特惠(终身会员:原价￥98):￥58"
+    dict["tipText"] = "双十二来临之际,特推出特惠"
+    dict["orderName"] = "日出日落月相双十二特惠(终身会员)"
 
     dict["lifeprice"] = "98"
     dict["monthprice"] = "6"
@@ -148,7 +148,7 @@ def solunartidesconfig():
     appversion = request.args.get("appVersion", "5.0")
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026, 1, 12, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026, 12, 14, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -157,19 +157,16 @@ def solunartidesconfig():
     else:
         dict["isOpen"] = False
 
-    if appversion.startswith("5.0"):
-        pass
-    else:
-        dict["isOpen"] = False
 
-    dict["homeText"] = "双十一特惠终身会员原198元现88元"
+
+    dict["homeText"] = "双十二特惠终身会员原198元现88元"
     dict["amount"] = "88.00"
-    dict["mineText"] = "双十一特惠"
+    dict["mineText"] = "双十二特惠"
     dict["freeDays"] = 2
     dict["harbourDays"] = 30  # 港口的天数
-    dict["buttonText"] = "双节特惠(终身会员:原价￥198):￥88"
-    dict["tipText"] = "中秋节和国庆节来临之际，特推出特惠。"
-    dict["orderName"] = "月相潮汐表双节特惠(终身会员)"
+    dict["buttonText"] = "双十二特惠(终身会员:原价￥198):￥88"
+    dict["tipText"] = "双十二来临之际，特推出特惠。"
+    dict["orderName"] = "月相潮汐表双十二特惠(终身会员)"
     result[x_data] = dict
     return json.dumps(result)
 
@@ -181,7 +178,7 @@ def astroconfig():
     result[x_code] = 200
     dict = {}
 
-    outtime = datetime.datetime(2026,12, 18, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026,12, 14, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -197,12 +194,12 @@ def astroconfig():
     # else:
     #     dict["isOpen"] = False
 
-    dict["homeText"] = "流星雨特惠终身会员原98元现58元"
+    dict["homeText"] = "双十二特惠终身会员原98元现58元"
     dict["amount"] = "58.00"
-    dict["mineText"] = "流星雨特惠"
-    dict["buttonText"] = "流星雨特惠(终身会员:原价￥98):￥58"
-    dict["tipText"] = "年度最大流星雨，双子座流星雨(ZHR150)来临之际,特推出特惠"
-    dict["orderName"] = "天文观星指南流星雨特惠(终身会员)"
+    dict["mineText"] = "双十二特惠"
+    dict["buttonText"] = "双十二特惠(终身会员:原价￥98):￥58"
+    dict["tipText"] = "双十二来临之际,特推出特惠"
+    dict["orderName"] = "天文观星指南双十二特惠(终身会员)"
     dict["lifeprice"] = "98"
     dict["monthprice"] = "6"
     dict["yearprice"] = "36"
