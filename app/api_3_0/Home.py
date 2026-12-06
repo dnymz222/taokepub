@@ -113,8 +113,7 @@ def fishconfig():
     else:
             dict["isOpen"] = False
 
-    if appversion == "5.8":
-        dict["isOpen"] = False
+
 
     dict["homeText"] = "双十二特惠终身会员原98现28元"
     dict["amount"] = "28.00"
@@ -126,6 +125,9 @@ def fishconfig():
     dict["monthprice"] = "6"
     dict["yearprice"] = "36"
     dict["viewdays"] = 1
+    if appversion == "6.0":
+        dict["isOpen"] = False
+        dict["viewdays"] = 2
     result[x_data] = dict
     return json.dumps(result)
 
