@@ -127,7 +127,7 @@ def fishconfig():
     dict["viewdays"] = 1
     if appversion == "6.0":
         dict["isOpen"] = False
-        dict["viewdays"] = 2
+        dict["viewdays"] = 1
     result[x_data] = dict
     return json.dumps(result)
 
