@@ -104,7 +104,7 @@ def fishconfig():
 
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026,   12, 14, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026,   1, 4, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -115,19 +115,17 @@ def fishconfig():
 
 
 
-    dict["homeText"] = "双十二特惠终身会员原98现28元"
-    dict["amount"] = "28.00"
-    dict["mineText"] = "双十二特惠"
-    dict["buttonText"] = "双十二特惠(终身会员:原价￥98):￥28"
-    dict["tipText"] = "双十二来临之际，特推出特惠。"
-    dict["orderName"] = "钓鱼天气双十二特惠(终身会员)"
+    dict["homeText"] = "新年特惠终身会员原98现58元"
+    dict["amount"] = "58.00"
+    dict["mineText"] = "新年特惠"
+    dict["buttonText"] = "新年特惠(终身会员:原价￥98):￥58"
+    dict["tipText"] = "2027年来临之际，特推出特惠。"
+    dict["orderName"] = "钓鱼天气新年特惠(终身会员)"
     dict["lifeprice"] = "98"
     dict["monthprice"] = "6"
     dict["yearprice"] = "36"
     dict["viewdays"] = 1
-    if appversion == "6.0":
-        dict["isOpen"] = False
-        dict["viewdays"] = 1
+
     result[x_data] = dict
     return json.dumps(result)
 
