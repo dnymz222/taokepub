@@ -104,7 +104,7 @@ def fishconfig():
 
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026,   1, 4, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026,   12, 4, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -148,7 +148,7 @@ def solunartidesconfig():
     appversion = request.args.get("appVersion", "5.0")
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026, 12, 14, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026, 11, 14, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
