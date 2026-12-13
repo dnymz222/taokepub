@@ -16,7 +16,7 @@ class VipUser(db.Model):
     registerdate = db.Column(db.Date,unique=False)
     password = db.Column(db.String(80), unique=False)
     isvip  = db.Column(db.Boolean,unique=False)
-    type = db.Column(db.Integer,unique=False)  #0.非会员 1.包年 2.终身
+    type = db.Column(db.Integer,unique=False)  #0.非会员 1.包年 2.终身 3: 季度 9： 包月
     startdate = db.Column(db.Date,unique=False)
     app = db.Column(db.String(32),unique=False)
     trade_no = db.Column(db.String(64), unique=False)
