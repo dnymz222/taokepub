@@ -162,7 +162,7 @@ def solunartidesconfig():
     dict["homeText"] = "双十二特惠终身会员原198元现88元"
     dict["amount"] = "88.00"
     dict["mineText"] = "双十二特惠"
-    dict["freeDays"] = 2
+    dict["freeDays"] = 7
     dict["harbourDays"] = 30  # 港口的天数
     dict["buttonText"] = "双十二特惠(终身会员:原价￥198):￥88"
     dict["tipText"] = "双十二来临之际，特推出特惠。"
