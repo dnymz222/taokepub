@@ -45,11 +45,11 @@ def soluanrconfig():
         dict["isOpen"] = False
 
 
-    dict["homeText"] = "新年特别特惠终身会员原98元现58元"
+    dict["homeText"] = "新年特惠终身会员原98元现58元"
     dict["amount"] = "58.00"
-    dict["mineText"] = "新年特别特惠"
+    dict["mineText"] = "新年特惠"
     dict["buttonText"] = "新年特别特惠(终身会员:原价￥98):￥58"
-    dict["tipText"] = "2027来临之际,特推出重磅特惠"
+    dict["tipText"] = "2027来临之际,特推出特惠"
     dict["orderName"] = "日出日落月相新年特惠(终身会员)"
 
     dict["lifeprice"] = "98"
