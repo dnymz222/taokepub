@@ -823,39 +823,15 @@ def ngccPage():
 
 @solunar.route("/metershower")
 def metershower():
-    year = request.args.get("year","2021")
-    osp = request.args.get("os","iOS")
-    result = {}
-    list = []
 
 
-    if osp == "android":
+    path = os.path.join(basedir,"static","2027meteoshowers.json")
+    rf = open(path,"r")
+    jdict = json.loads(rf.read())
 
-        path = os.path.join(basedir,"static","2026meteoshowers.json")
-        rf = open(path,"r")
-        jdict = json.loads(rf.read())
-
-        return json.dumps(jdict)
+    return json.dumps(jdict)
 
 
-    else:
-
-
-        try:
-            metershowers = db.session.query(MeteorShowers).filter(MeteorShowers.year == year).order_by(MeteorShowers.index).all()
-
-            for metershowerobject in metershowers:
-                dict = metershowerobject.meteoshowersDict()
-                list.append(dict)
-            result[x_code] = 200
-            result[x_data] = list
-
-        except Exception as e:
-            db.session.rollback()
-            result[x_meesage]  = "%s"%e
-            result[x_code]  = 201
-
-        return json.dumps(result)
 
 
 @solunar.route("/constellation/detail/json")

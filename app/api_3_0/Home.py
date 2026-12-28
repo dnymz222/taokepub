@@ -49,7 +49,7 @@ def soluanrconfig():
     dict["amount"] = "58.00"
     dict["mineText"] = "新年特惠"
     dict["buttonText"] = "新年特别特惠(终身会员:原价￥98):￥58"
-    dict["tipText"] = "2027来临之际,特推出特惠"
+    dict["tipText"] = "2027来临之际,特推出特别特惠"
     dict["orderName"] = "日出日落月相新年特惠(终身会员)"
 
     dict["lifeprice"] = "98"
@@ -115,11 +115,11 @@ def fishconfig():
 
 
 
-    dict["homeText"] = "新年特别特惠终身会员原98现28元"
-    dict["amount"] = "28.00"
-    dict["mineText"] = "新年特别特惠"
-    dict["buttonText"] = "新年特惠(终身会员:原价￥98):￥28"
-    dict["tipText"] = "2027年来临之际，特推出特别特惠。"
+    dict["homeText"] = "新年特惠终身会员原98现58元"
+    dict["amount"] = "58.00"
+    dict["mineText"] = "新年特惠"
+    dict["buttonText"] = "新年特惠(终身会员:原价￥98):￥58"
+    dict["tipText"] = "2027年来临之际，特推出特惠。"
     dict["orderName"] = "钓鱼天气新年特惠(终身会员)"
     dict["lifeprice"] = "98"
     dict["monthprice"] = "6"
@@ -148,7 +148,7 @@ def solunartidesconfig():
     appversion = request.args.get("appVersion", "5.0")
 
     dict["isUpgrade"] = False
-    outtime = datetime.datetime(2026, 11, 14, hour=0, minute=0, second=0, microsecond=0)
+    outtime = datetime.datetime(2026, 1, 4, hour=0, minute=0, second=0, microsecond=0)
 
     nowtime = datetime.datetime.now()
 
@@ -159,9 +159,9 @@ def solunartidesconfig():
 
 
 
-    dict["homeText"] = "双十二特惠终身会员原198元现88元"
+    dict["homeText"] = "新年特惠终身会员原198元现88元"
     dict["amount"] = "88.00"
-    dict["mineText"] = "双十二特惠"
+    dict["mineText"] = "新年特惠"
     dict["freeDays"] = 7
     dict["harbourDays"] = 30  # 港口的天数
     dict["buttonText"] = "双十二特惠(终身会员:原价￥198):￥88"
