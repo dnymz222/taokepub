@@ -44,6 +44,10 @@ def soluanrconfig():
     else:
         dict["isOpen"] = False
 
+    if appversion == "7.8":
+
+        dict["isOpen"] = False
+
 
     dict["homeText"] = "新年特惠终身会员原98元现58元"
     dict["amount"] = "58.00"
