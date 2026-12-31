@@ -44,9 +44,9 @@ def soluanrconfig():
     else:
         dict["isOpen"] = False
 
-    if appversion == "7.8":
-
-        dict["isOpen"] = False
+    # if appversion == "7.8":
+    #
+    #     dict["isOpen"] = False
 
 
     dict["homeText"] = "新年特惠终身会员原98元现58元"
@@ -119,10 +119,10 @@ def fishconfig():
 
 
 
-    dict["homeText"] = "新年特惠终身会员原98现58元"
-    dict["amount"] = "58.00"
+    dict["homeText"] = "新年特惠终身会员原98现36元"
+    dict["amount"] = "36.00"
     dict["mineText"] = "新年特惠"
-    dict["buttonText"] = "新年特惠(终身会员:原价￥98):￥58"
+    dict["buttonText"] = "新年特惠(终身会员:原价￥98):￥36"
     dict["tipText"] = "2027年来临之际，特推出特惠。"
     dict["orderName"] = "钓鱼天气新年特惠(终身会员)"
     dict["lifeprice"] = "98"
